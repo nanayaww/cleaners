@@ -1,0 +1,37 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+@import "tailwindcss";
+@plugin "daisyui" {
+  exclude: rootscrollgutter, rootcolor;
+}
+
+@theme {
+  --font-inter: "inter";
+}
+
+html {
+  min-height: 100vh;
+}
+
+body {
+  background-color: #fff;
+  min-height: 100dvh;
+}
+
+@layer components {
+  .services-card {
+    @apply flex flex-col gap-4 bg-slate-100 p-4 rounded-lg;
+  }
+
+  .services-card h2 {
+    @apply font-bold;
+  }
+
+  .profile-card {
+    @apply absolute z-20 w-full bg-gradient-to-r from-white/40 to-white/40 bottom-0 p-4 text-black;
+  }
+
+  .reviews-card {
+    @apply flex flex-col gap-4 bg-slate-100 p-4 rounded-lg max-w-70;
+  }
+}
